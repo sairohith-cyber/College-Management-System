@@ -1,0 +1,27 @@
+
+COLLEGE STUDENT DETAILS
+
+1. Student ID: 101
+   Name: Sairohith H
+   Department: Computer Science
+   Email: sairohith25@gmail.com
+
+2. Student ID: 102
+   Name: Tilak
+   Department: Information Technology
+   Email: Tilak102@gmail.com
+
+3. Student ID: 103
+   Name: Sam
+   Department: Computer Applications
+   Email: Sam54@gmail.com
+
+4. Student ID: 104
+   Name: Rakesh P
+   Department: Electronics
+   Email: Rakp@gmail.com
+
+5. Student ID: 105
+   Name: Karthik S
+   Department: Computer Science
+   Email: karthik105@gmail.com
